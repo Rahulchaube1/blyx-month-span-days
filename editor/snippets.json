@@ -1,0 +1,12 @@
+{
+  "month_span_days": {
+    "prefix": "month_span_days",
+    "body": "month_span_days(${1:year}, ${2:month})",
+    "description": "Month Span Days \u00b7 Return the Gregorian length of a named month for positive civil years. Invalid months and years return minus one."
+  },
+  "Import month_span_days": {
+    "prefix": "use_month_span_days",
+    "body": "use vendor::month_span_days::month_span_days;",
+    "description": "Import the installed Month Span Days module"
+  }
+}
