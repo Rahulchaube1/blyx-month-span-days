@@ -6,6 +6,9 @@ Return the Gregorian length of a named month for positive civil years. Invalid m
 
 Calendar, time and scheduling · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-month-span-days](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-month-span-days.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-month-span-days)
+
 ## Function
 
 ```blyx
